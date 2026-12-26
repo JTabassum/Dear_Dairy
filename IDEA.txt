@@ -1,0 +1,13 @@
+a diary app that incldues the following:
+
+1. sign in
+    a. user
+    b. pass
+    c. secret question?
+2. see previous enteries
+    a. each has a date
+        //how do i do that? how do i make sure the dates are correct?
+        //enter them in before you type?
+    b. opens in another window
+3. a "new" button that lets them create a new entry
+4. a "tabs" button to let them organise thier entereis into tabs.
